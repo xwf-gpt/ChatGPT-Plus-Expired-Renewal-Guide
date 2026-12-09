@@ -1,5 +1,7 @@
 # ChatGPT Plus 到期后聊天记录会丢吗？国内续费 Plus / Pro 完整教程
 
+> 新下单请使用新的第三方推广入口；已付款的旧订单、退款和售后仍按原订单通知处理，不要把旧订单号填到新站。
+
 很多国内用户第一次开通 ChatGPT Plus 后，快到期时都会担心：
 
 * Plus 到期后聊天记录会不会消失？
@@ -16,7 +18,7 @@ OpenAI 的帮助文档显示，取消个人订阅后，付费方案会在当前�
 
 国内需要重新开通 Plus、Pro 或 Codex 相关服务，可以参考：
 
-**爱续费：https://cwx.aixufei.com**
+**爱续费：https://cwxaichong.com/**
 
 ---
 
@@ -78,7 +80,7 @@ Plus 到期 ≠ 自动清空聊天
 
 如果原来的付款方式已经无法使用，没有海外信用卡，也不想折腾虚拟卡，可以查看：
 
-**爱续费：https://cwx.aixufei.com**
+**爱续费：https://cwxaichong.com/**
 
 ---
 
@@ -105,7 +107,7 @@ OpenAI 也建议管理 Plus 或 Pro 时确认自己登录的是购买订阅时�
 
 打开：
 
-**https://cwx.aixufei.com**
+**https://cwxaichong.com/**
 
 查看当前提供的 Plus、Pro、Codex 相关方案。
 
@@ -257,6 +259,6 @@ Plus 到期
 
 如果国内没有海外信用卡，需要继续开通 ChatGPT Plus、Pro 或 Codex，可以参考：
 
-**爱续费：https://cwx.aixufei.com**
+**爱续费：https://cwxaichong.com/**
 
 > 爱续费为第三方服务平台，并非 OpenAI 官方网站。具体套餐、价格、支付方式、处理时间及售后规则，请以网站实时页面说明为准。
